@@ -7,7 +7,7 @@ services:
       - .env
     environment:
       NODE_ENV: production
-      PORT: 4001
+      PORT: ${PORT}
     ports:
-      - "4001:4001"
+      - "${PORT}:${PORT}"
     restart: unless-stopped
